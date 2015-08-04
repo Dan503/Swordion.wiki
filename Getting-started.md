@@ -13,7 +13,7 @@
 
 ## Download
 
-Step one is to clone or download a copy of Swordion onto your computer so you have a master copy that you can use in all future projects. You need the whole thing. After that, copy the Swordion files into the folder you want to build the site in. Use that copy as a base for your project.
+Step one is to clone `https://github.com/Dan503/Swordion.git` or [[download|https://github.com/Dan503/Swordion/archive/master.zip]] a copy of Swordion onto your computer so you have a master copy that you can use in all future projects. You need the whole thing. After that, copy the Swordion files into the folder you want to build the site in. Use that copy as a base for your project.
 
 ---------------
 
