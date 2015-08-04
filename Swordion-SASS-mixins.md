@@ -5,7 +5,7 @@ _(All the mixins start with "M-" because my preferred editor doesn&rsquo;t like 
 All global SASS mixins are stored here:
 /assets/sass/02-mixins/
 
-Available Mixins:
+##Available Mixins
 
 **Media queries:** Write media queries that are based on the objective they are trying to achieve rather than based on the screen size of the window.
 
