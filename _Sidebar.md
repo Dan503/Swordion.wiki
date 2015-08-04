@@ -25,4 +25,4 @@
   * [[Using Variables instead|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system#using-variables-instead]]
   * [[The Swordion solution|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system#the-swordion-solution]]
 
-* Extra out of date notes about other stuff Swordion can do
+* [[Extra out of date notes about other stuff Swordion can do|https://github.com/Dan503/Swordion/wiki/Extra-out-of-date-notes-about-other-stuff-Swordion-can-do]]
