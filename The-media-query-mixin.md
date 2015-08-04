@@ -1,5 +1,5 @@
 ````````SASS
-@include M-mq($range, $start-breakpoint, $end-breakpoint){ @content }
+@include M-mq($range, $start-breakpoint: null, $end-breakpoint: null){ @content }
 ````````
 
 This is probably the number 1 most useful mixin in Swordion.
