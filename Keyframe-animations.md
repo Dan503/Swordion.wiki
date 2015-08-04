@@ -4,10 +4,10 @@
 
 ##In this section
 
-* Basic Usage
-* Auto generated keyframes
-* Animation settings
-* Predefined keyframe animations
+* [[Basic Usage|https://github.com/Dan503/Swordion/wiki/Keyframe-animations#basic-usage]]
+* [[Auto generated keyframes|https://github.com/Dan503/Swordion/wiki/Keyframe-animations#auto-generated-keyframes]]
+* [[Animation settings|https://github.com/Dan503/Swordion/wiki/Keyframe-animations#animation-settings]]
+* [[Predefined keyframe animations|https://github.com/Dan503/Swordion/wiki/Keyframe-animations#predefined-keyframe-animations]]
 
 ##Basic Usage
 
