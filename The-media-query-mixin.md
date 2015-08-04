@@ -1,15 +1,15 @@
+````````SASS
+@include M-mq($range, $start-breakpoint, $end-breakpoint){ @content }
+````````
+
+This is probably the number 1 most useful mixin in Swordion.
+
 ##In this section
 
 * [[Basic usage|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#basic-usage]]
 * [[Using $MQ-xxxxx variables|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#using-mq-xxxxx-variables]]
 * [[Media Query "or" statements|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-or-statements]]
 * [[Media Query Break points|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-break-points]]
-
-````````SASS
-@include M-mq($range, $start-breakpoint, $end-breakpoint){ @content }
-````````
-
-This is probably the number 1 most useful mixin in Swordion.
 
 ##Basic usage
 
