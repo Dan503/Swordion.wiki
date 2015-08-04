@@ -14,11 +14,9 @@ This documentation (and this whole thing in general) is a __work in progress__ a
 
 ## Contents
 
-* Getting started
-* The Class system
-* The JavaScript system
-* The grid system
-* Swordion SASS mixins
-  * The Media query mixin
-  * The animation mixins
-* Extra out of date notes
+* [[Getting started|https://github.com/Dan503/Swordion/wiki/Getting-started]]
+* [[The Class system|https://github.com/Dan503/Swordion/wiki/The-class-system]]
+* [[The grid system|https://github.com/Dan503/Swordion/wiki/The-grid-system]]
+* [[Swordion SASS mixins|https://github.com/Dan503/Swordion/wiki/Swordion-SASS-mixins]]
+* [[The JavaScript system|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system]]
+* [[Extra out of date notes about other stuff Swordion can do|https://github.com/Dan503/Swordion/wiki/Extra-out-of-date-notes-about-other-stuff-Swordion-can-do]]

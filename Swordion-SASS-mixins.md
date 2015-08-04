@@ -1,4 +1,4 @@
-Writing SASS with Swordion as your base is an absolute dream. The SASS mixins in Swordion are extremely powerful and have very simple syntax. You will be able to do far more complex css tasks than you would have ever have dared to do with plain CSS.
+Writing SASS with Swordion as your base is an absolute dream. The SASS mixins in Swordion are extremely powerful and have very simple syntax. You will be able to do far more complex css tasks than you would have ever dared to do with plain CSS.
 
 _(All the mixins start with "M-" because my preferred editor doesn&rsquo;t like ending keyboard shortcut code snippets with a space)_
 
@@ -7,9 +7,9 @@ All global SASS mixins are stored here:
 
 ##Available Mixins
 
-**Media queries:** Write media queries that are based on the objective they are trying to achieve rather than based on the screen size of the window.
+**[[Media queries|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin]]:** Write media queries that are based on the objective they are trying to achieve rather than based on the screen size of the window.
 
-**Animations:** animate your sites like never before purely through CSS. You won't believe how easy it is to write even the most complex of CSS animations
+**[[Transition|https://github.com/Dan503/Swordion/wiki/Transition-animations]] and [[keyframe|https://github.com/Dan503/Swordion/wiki/Keyframe-animations]] animations:** animate your sites like never before purely through CSS. You won't believe how easy it is to write even the most complex of CSS animations!
 
 **CSS3 shortening:** Reduce the amount you need to write with simpler syntax for CSS3
 
