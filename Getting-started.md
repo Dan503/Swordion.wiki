@@ -1,10 +1,15 @@
-##Section contents
+##In this section
 
 * <a href="#download">Download</a>
 * <a href="#dependencies">Dependencies</a>
 * <a href="#local-php-server">Local PHP server</a>
+  * [[Installing the Easy PHP local server (PC only)|https://github.com/Dan503/Swordion/wiki/Getting-started#installing-the-easy-php-local-server-pc-only]]
+  * [[Setting up a new project with EasyPHP|https://github.com/Dan503/Swordion/wiki/Getting-started#setting-up-a-new-project-with-easyphp]]
 * <a href="#installing-image-magik">Installing Image Magik</a>
 * <a href="#getting-grunt-and-sass-working">Getting Grunt and SASS working</a>
+  * [[First time use|https://github.com/Dan503/Swordion/wiki/Getting-started#first-time-use]]
+  * [[When starting work on someone elses project|https://github.com/Dan503/Swordion/wiki/Getting-started#when-starting-work-on-someone-elses-project]]
+  * [[When returning to a project you have been working on|https://github.com/Dan503/Swordion/wiki/Getting-started#when-returning-to-a-project-you-have-been-working-on]]
 
 ## Download
 
