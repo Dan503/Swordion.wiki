@@ -3,10 +3,10 @@
 ````````
 
 ##In this Section
-* Basic usage
-* Alter timings
-* Target specific attributes
-* Advanced transition settings
+* [[Basic usage|https://github.com/Dan503/Swordion/wiki/Transition-animations#basic-usage]]
+* [[Alter timings|https://github.com/Dan503/Swordion/wiki/Transition-animations#alter-timings]]
+* [[Target specific attributes|https://github.com/Dan503/Swordion/wiki/Transition-animations#target-specific-attributes]]
+* [[Advanced transition settings|https://github.com/Dan503/Swordion/wiki/Transition-animations#advanced-transition-settings]]
 
 ##Basic usage
 
