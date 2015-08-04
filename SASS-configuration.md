@@ -1,6 +1,7 @@
 ##In this section
 * [[Variable naming system|]]
   * Base variables
+    * Colors
 
 ##Variable naming system
 Swordion works off a `base > global > module` sort of system when naming variables.
@@ -8,9 +9,9 @@ Swordion works off a `base > global > module` sort of system when naming variabl
 ###Base variables
 Base variables are the most general variables used in Swordion. They are the foundation that the other two variables types refer back to. There are only 2 types of base variable:
 
-####colors
+####Colors
 
-Colors are found in `/assets/sass/00-config/00-colors--base.scss`. Base colors are named after the colours actual name followed by the colors lightness compared to the other shades of the same color. It is also preceded by a `$CB-` prefix to say that it is a colour variable and that it is a base variable ("C" for "Color" and "B" for "Base"). There are 5 main names that the colour can be split into in terms of lightness:
+Colors are found in `/assets/sass/00-config/00-colors--base.scss`. Base colors are named after the colors actual name followed by the colors lightness compared to the other shades of the same color. It is also preceded by a `$CB-` prefix to say that it is a color variable and that it is a base variable ("C" for "Color" and "B" for "Base"). There are 5 main names that the color can be split into in terms of lightness:
 
 1. pale
 0. light
@@ -32,14 +33,37 @@ This can be extended out to this if needed:
 0. dark
 0. darker
 
-It is **far easier** to set up all your variable colors at the very beginning of a project rather than jumping straight in and trying to constantly shoehorn new colours into the system. This will be easiest if you are able to get a swatch pallet off the designer with every colour they used in the site.
+It is **far easier** to set up all your variable colors at the very beginning of a project rather than jumping straight in and trying to constantly shoehorn new colors into the system. This will be easiest if you are able to get a swatch pallet off the designer with every color they used in the site.
 
 Here is an example of what a basic color config would look like:
 
 `````````````SASS
+//Base colors example
+
 $CB-blue-pale: #c9d9eb; //lightest
 $CB-blue-light: #0084b4;
 $CB-blue-mid: #2578a7;
 $CB-blue-dim: #1f3768;
 $CB-blue-dark: #0f163c; //darkest
+`````````````
+
+In order to help make it easier to select hover colors while building your site, I recommend also creating base hover colors. A base hover color ends in `--hover`. We then `tint()` or `shade()` the regular base color by a percentage depending on if the color is light or dark. typically, it's best to make dark colors darker (shade) and light colors lighter (tint) to help prevent text becoming unreadable on hover.
+
+`````````````SASS
+//Creating base hover colors
+
+$hoverModifier: 50%;
+
+$CB-blue-pale: #c9d9eb; //lightest
+$CB-blue-light: #0084b4;
+$CB-blue-mid: #2578a7;
+$CB-blue-dim: #1f3768;
+$CB-blue-dark: #0f163c; //darkest
+
+   //blue hover states
+   $CB-blue-pale--hover: tint($CB-blue-pale, $hoverModifier);
+   $CB-blue-light--hover: tint($CB-blue-light, $hoverModifier);
+   $CB-blue-mid--hover: shade($CB-blue-mid, $hoverModifier);
+   $CB-blue-dim--hover: shade($CB-blue-dim, $hoverModifier);
+   $CB-blue-dark--hover: shade($CB-blue-dark, $hoverModifier);
 `````````````
