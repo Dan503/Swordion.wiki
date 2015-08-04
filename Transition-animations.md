@@ -43,7 +43,7 @@ Adding a delay can be done like this:
 To change the ease style you can do this
 
 `````````````SASS
-Changing the ease style
+CHANGING THE EASE STYLE
 
 //using custom timing
 @include M-animate(0.5s, linear);
@@ -57,7 +57,7 @@ Changing the ease style
 If you only want to animate particular CSS attributes you can do this:
 
 `````````````SASS
-Specifying attributes to animate
+SPECIFYING ATTRIBUTES TO ANIMATE
 
 /*using custom settings*/
 @include M-animate(0.5s, linear, background border);
@@ -79,7 +79,7 @@ transition: background 0.2s ease-in-out, border 0.2s ease-in-out;
 That's pretty cool but what about if we want to give the background and border animation a duration of 1s with a 0.5s delay and a linear ease, but on the same element we also want to animate the opacity with default settings? It's easy with Swordion :)
 
 `````````````SASS
-Advanced transition settings
+ADVANCED TRANSITION SETTINGS
 
 $transition: (
 	attributes: background border,
