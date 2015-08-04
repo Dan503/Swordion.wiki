@@ -13,7 +13,7 @@ You can use the global mixins folder to use the Swordion mixins in an old projec
   * Local PHP server
     * Installing Easy PHP local server (PC only)
     * Setting up a new project with EasyPHP
-  * Image Magik
+  * Installing Image Magik
   * Getting Grunt and SASS working
     * First time use
     * When starting work on someone elses project
