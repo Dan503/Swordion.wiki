@@ -1,5 +1,3 @@
---------------------
-
 ##Warning!
 
 _The notes below are out of date (and horribly formatted) but I want to put something up here to give an idea of what this thing can do. I'll update this later on to be more accurate (and prettier)._
