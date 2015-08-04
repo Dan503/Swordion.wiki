@@ -1,4 +1,4 @@
-Writing SASS with Swordion as your base is an absolute dream. The SASS mixins in Swordion are extremely powerful and have very simple syntax. You will be able to do far more complex css tasks than you would have ever have dared to do with plain CSS.
+Writing SASS with Swordion as your base is an absolute dream. The SASS mixins in Swordion are extremely powerful and have very simple syntax. You will be able to do far more complex css tasks than you would have ever dared to do with plain CSS.
 
 _(All the mixins start with "M-" because my preferred editor doesn&rsquo;t like ending keyboard shortcut code snippets with a space)_
 
