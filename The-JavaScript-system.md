@@ -116,7 +116,7 @@ Now here is a run down of the code above:
 
 ###Swordion JS targeting functions
 
-`````````````````````````
+`````````````````````````JS
 //Returns a data-jshook attribute selector (needs to be like this so they are treated similarly to classes)
 Hook('xxx') => '[data-jshook^="module__function "], [data-jshook*=" module__function "], [data-jshook$=" module__function"], [data-jshook="module__function"]'
 
@@ -132,7 +132,7 @@ id('xxx') => "#module__element"
 
 ###Swordion "mod" functions
 
-``````````````````````````
+``````````````````````````JS
 //Adds a class
 .modAddClass('xxx') = .addClass(Span('xxx'))
 
