@@ -106,7 +106,7 @@ Now here is a run down of the code above:
 7. This needs to be re-declared inside any function that happens outside of the initial page load. It is how the targeting functions understand what module you are referring to. I realise that re-declaring this line all the time isn't all that nice but I haven't found a better way of doing it.
 8. This is an example of using one of the mod class methods Swordion comes with. It works the same way as the jQuery class manipulator functions except it has "mod" (short for module) at the front and knows to expect something from the moduleTargets object instead of an exact match with the html.
 
-##Swordion JS targeting functions
+###Swordion JS targeting functions
 
 `````````````````````````
 //Returns a data-jshook attribute selector (needs to be like this so they are treated similarly to classes)
@@ -122,7 +122,7 @@ Span('xxx') => "module__element--modifier"
 id('xxx') => "#module__element"
 ``````````````````````````
 
-##Swordion "mod" functions
+###Swordion "mod" functions
 
 ``````````````````````````
 //Adds a class
