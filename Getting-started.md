@@ -1,10 +1,10 @@
 ##Section contents
 
-* Download
-* Dependencies
-* Local PHP server
-* Installing Image Magik
-* Getting Grunt and SASS working
+* <a href="#download">Download</a>
+* <a href="#dependencies">Dependencies</a>
+* <a href="#local-php-server">Local PHP server</a>
+* <a href="#installing-image-magik">Installing Image Magik</a>
+* <a href="#getting-grunt-and-sass-working">Getting Grunt and SASS working</a>
 
 ## Download
 
