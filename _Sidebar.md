@@ -11,13 +11,14 @@
 
 ----------
 
-* The grid system
-  * Setting grid column widths
-  * Nesting grids
-  * Enable wrapping for multiple rows
-  * Using the grid system for horizontal nav bars
-  * Adding gutters
-  * Adding borders to cells
+* [[The grid system|https://github.com/Dan503/Swordion/wiki/The-grid-system]]
+  * [[Setting grid column widths|https://github.com/Dan503/Swordion/wiki/The-grid-system#setting-grid-column-widths]]
+  * [[Nesting grids|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-colspan-feature]]
+  * [[Enable wrapping for multiple rows|https://github.com/Dan503/Swordion/wiki/The-grid-system#enable-wrapping-for-multiple-rows]]
+  * [[Using the grid system for horizontal nav bars|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-grid-system-for-horizontal-nav-bars]]
+  * [[Adding gutters|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-gutters]]
+  * [[Adding borders to cells|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-with-a-gutter]]
+  * [[Adding borders to cells WITHOUT gutters|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-without-gutters]]
 
 ----------
 
