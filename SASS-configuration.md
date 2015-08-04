@@ -1,7 +1,8 @@
 ##In this section
 * [[Variable naming system|]]
   * Base variables
-    * Colors
+    * Base colors
+    * Base break points
 
 ##Variable naming system
 Swordion works off a `base > global > module` sort of system when naming variables.
@@ -9,9 +10,9 @@ Swordion works off a `base > global > module` sort of system when naming variabl
 ###Base variables
 Base variables are the most general variables used in Swordion. They are the foundation that the other two variables types refer back to. There are only 2 types of base variable:
 
-####Colors
+####Base colors
 
-Colors are found in `/assets/sass/00-config/00-colors--base.scss`. Base colors are named after the colors actual name followed by the colors lightness compared to the other shades of the same color. It is also preceded by a `$CB-` prefix to say that it is a color variable and that it is a base variable ("C" for "Color" and "B" for "Base"). There are 5 main names that the color can be split into in terms of lightness:
+Base colors are found in `/assets/sass/00-config/00-colors--base.scss`. Base colors are named after the colors actual name followed by the colors lightness compared to the other shades of the same color. It is also preceded by a `$CB-` prefix to say that it is a color variable ("C") and that it is also a base variable ("B"). There are 5 main names that the color can be split into in terms of lightness:
 
 1. pale
 0. light
