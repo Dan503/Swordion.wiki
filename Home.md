@@ -9,7 +9,7 @@ You can use the global mixins folder to use the Swordion mixins in an old projec
 ## Contents
 
 * Getting started
-  * Dependancies
+  * Dependencies
   * Local PHP server
     * Installing Easy PHP local server (PC only)
     * Setting up a new project with EasyPHP
