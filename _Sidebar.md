@@ -17,9 +17,8 @@
 
 * [[Swordion SASS mixins|https://github.com/Dan503/Swordion/wiki/Swordion-SASS-mixins]]
   * The Media query mixin
-  * The animation mixins
-    * Transition animations
-    * Keyframe animations
+  * Transition animations
+  * Keyframe animations
 
 * [[The JavaScript system|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system]]
   * [[The problem with writing BEM in JS|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system#the-problem-with-writing-bem-in-js]]
