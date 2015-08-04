@@ -1,15 +1,16 @@
-Swordion features a robust responsive grid system that is based on fractions. It uses flexbox styling with table or floated styling (depending on context) as a backup for IE8 and 9.
+Swordion features a robust responsive grid system that is based on fractions. It uses flexbox styling with table or floated styling (depending on context) as a backup for Browsers that don't support flexbox.
 
 ##In this section
 
-* Setting grid column widths
+* [[Setting grid column widths|https://github.com/Dan503/Swordion/wiki/The-grid-system#setting-grid-column-widths]]
   * Using the colspan feature
-* Nesting grids
-* Enable wrapping for multiple rows
-* Using the grid system for horizontal nav bars
-* Adding gutters
+* [[Nesting grids|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-colspan-feature]]
+* [[Enable wrapping for multiple rows|https://github.com/Dan503/Swordion/wiki/The-grid-system#enable-wrapping-for-multiple-rows]]
+* [[Using the grid system for horizontal nav bars|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-grid-system-for-horizontal-nav-bars]]
+* [[Adding gutters|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-gutters]]
   * Applying gutter spacing to the outer edges
-* Adding borders to cells
+* [[Adding borders to cells|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-with-a-gutter]]
+  * [[Adding borders to cells WITHOUT gutters|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-without-gutters]]
 
 ##Setting grid column widths
 
