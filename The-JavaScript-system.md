@@ -1,3 +1,11 @@
+##In this section:
+
+* [[The problem with writing BEM in JS|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system#the-problem-with-writing-bem-in-js]]
+* [[Using Variables instead|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system#using-variables-instead]]
+* [[The Swordion solution|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system#the-swordion-solution]]
+  * <a href="#swordion-js-targeting-functions">Swordion JS targeting functions</a>
+  * <a href="#swordion-mod-functions">Swordion "mod" functions</a>
+
 ##The problem with writing BEM in JS
 
 Using the BEM naming convention in javascript is painful. For example take a look at this simple bit of code that replicates the jQuery toggleClass() method when clicking an element:
