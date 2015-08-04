@@ -16,7 +16,7 @@
   * [[Adding borders to cells|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-with-a-gutter]]
 
 * [[Swordion SASS mixins|https://github.com/Dan503/Swordion/wiki/Swordion-SASS-mixins]]
-  * The Media query mixin
+  * [[The Media query mixin|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin]]
   * Transition animations
   * Keyframe animations
 
