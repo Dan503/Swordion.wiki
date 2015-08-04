@@ -17,7 +17,7 @@
 
 * [[Swordion SASS mixins|https://github.com/Dan503/Swordion/wiki/Swordion-SASS-mixins]]
   * [[The Media query mixin|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin]]
-  * Transition animations
+  * [[Transition animations|https://github.com/Dan503/Swordion/wiki/Transition-animations]]
   * Keyframe animations
 
 * [[The JavaScript system|https://github.com/Dan503/Swordion/wiki/The-JavaScript-system]]
