@@ -1,0 +1,71 @@
+﻿
+$BP-cell--fullWidth: $BPG-tabletView;
+$BP-btn--halfWidth: bp('small');
+
+$MQ-cell--not-fullWidth : (min, $BP-cell--fullWidth);
+$MQ-cell--is-fullWidth : (max,$BP-cell--fullWidth);
+
+$MQ-btn--is-halfWidth : (max, $BP-btn--halfWidth);
+
+$MQ-btn--no-minWidth :
+	(inside, bp('page'), $BP-cell--fullWidth),
+	(max, $BP-btn--halfWidth)
+;
+
+$MQ-info--has-layoutShift: (max, bp('small'));
+
+.overviewBase {
+	@include M-mq($MQ-cell--not-fullWidth){
+		margin: 30px 0 0;
+	}
+	&-cell {
+		@include M-mq($MQ-cell--is-fullWidth){
+			width: 100%!important;
+		}
+	}
+	&-info {
+		@include M-mq($MQ-cell--is-fullWidth){
+			padding-top: 20px;
+			text-align: center;
+		}
+		@include M-mq($MQ-info--has-layoutShift){
+			text-align: left;
+		}
+	}
+		&-label {
+			font-weight: $normal;
+			@include M-mq($MQ-info--has-layoutShift){
+				float: left;
+			}
+		}
+		&-link {
+			@include M-mq($MQ-info--has-layoutShift){
+				display: block;
+				margin-left: 75px;
+			}
+		}
+	&-btns {
+		width: 30%;
+		text-align: center;
+	}
+		&-btnCell {
+			@include M-mq($MQ-btn--is-halfWidth){
+				@include M-flex;
+				@include M-flexDirectionShift;
+				&:first-child {
+					padding-right: 10px;
+				}
+			}
+		}
+			&-btn {
+				@include M-mq($MQ-btn--is-halfWidth){
+					@include M-flexValign;
+					@include M-flexGrow;
+					width: 100%;
+				}
+				@include M-mq($MQ-btn--no-minWidth){
+					min-width: 0;
+					padding: 15px;
+				}
+			}
+}
