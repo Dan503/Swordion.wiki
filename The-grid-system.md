@@ -18,7 +18,7 @@ Here is a basic example of how to set a shared grid column width:
 
 ```````HTML
 <!-- Setting a shared column width -->
-<div class="grid grid--quarters">
+<div class="grid grid--cols-4">
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
@@ -26,42 +26,42 @@ Here is a basic example of how to set a shared grid column width:
 </div>
 ```````
 
-In this example, it would generate 4 columns of equal width across the page. At certain break points, the columns automatically alter their width to a more appropriate size. For example, if the grid is given the class "grid--quarters", currently at the "tablet" breakpoint (defined in the "break-points.scss" config file) the width of the columns change from 25% to 50%.
+In this example, it would generate 4 columns of equal width across the page. At certain break points, the columns automatically alter their width to a more appropriate size. For example, if the grid is given the class "grid--cols-4", currently at the "tablet" breakpoint (defined in the "break-points.scss" config file) the width of the columns change from 25% to 50%.
 
 Here is a full list of available grid column width classes and what their break points are (all of this can be altered in the "columns.scss" config file):
 
-- <strong>grid--full</strong>
+- <strong>grid--cols-1</strong>
   - Default column width: 100%;
   - Break points: none;
   - (Useful for when you still want access to the grid classes but you don't actually want any columns.)
 
-- <strong>grid--halves</strong>
+- <strong>grid--cols-2</strong>
   - Default column width: 50%;
   - Break points:
      - breaks at 'mobile' (600px) to 100% width;
 
-- <strong>grid--thirds</strong>
+- <strong>grid--cols-3</strong>
   - Default column width: 33.33333%;
   - Break points:
      - breaks at 'mobile' (600px) to 100% width;
 
-- <strong>grid--quarters</strong>
+- <strong>grid--cols-4</strong>
   - Default column width: 25%;
   - Break points:
      - breaks at 'tablet' (960px) to 50% width;
      - breaks at 'mobile' (600px) to 100% width;
 
-- <strong>grid--fiths</strong>
+- <strong>grid--cols-5</strong>
   - Default column width: 20%;
   - Break points:
-     - breaks at 'mid' (770px) to 33% width;
+     - breaks at 'tablet' (960px) to 33% width;
      - breaks at 'mobile' (600px) to 50% width;
      - breaks at 'small' (480px) to 100% width;
 
-- <strong>grid--sixths</strong>
+- <strong>grid--cols-6</strong>
   - Default column width: 16.66667%;
   - Break points:
-     - breaks at 'mid' (770px) to 33.33% width;
+     - breaks at 'tablet' (960px) to 33.33% width;
      - breaks at 'mobile' (600px) to 50% width;
      - breaks at 'small' (480px) to 100% width;
 
@@ -73,7 +73,7 @@ Here is an example of how to use the colspan feature:
 
 ```````HTML
 <!-- Adding an extra wide column -->
-<div class="grid grid--quarters">
+<div class="grid grid--cols-4">
 	<div class="grid__cell grid__cell--span-2"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
@@ -88,7 +88,7 @@ The class works as you would expect. The grid set to thids only accepts `--span-
 
 ```````HTML
 <!-- Disabling the default Media Queries to make module based Media Queries easier -->
-<div class="grid grid--quarters grid--disableMQs">
+<div class="grid grid--cols-4 grid--disableMQs">
 	<div class="grid__cell grid__cell--span-2"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
@@ -101,9 +101,9 @@ Disabling the media queries also really comes in handy when you need to nest gri
 
 ```````HTML
 <!-- Nesting grids inside one another and disabling the inner grid Media Queries -->
-<div class="grid grid--halves">
+<div class="grid grid--cols-2">
 	<div class="grid__cell">
-		<div class="grid grid--thirds grid--disableMQs">
+		<div class="grid grid--cols-3 grid--disableMQs">
 			<div class="grid__cell"><!-- grid content --></div>
 			<div class="grid__cell"><!-- grid content --></div>
 			<div class="grid__cell"><!-- grid content --></div>
@@ -121,7 +121,7 @@ Don't worry, media queries still work if this isn't enabled. It only affects des
 
 ```````HTML
 <!-- Nesting grids inside one another and disabling the inner grid Media Queries -->
-<div class="grid grid--halves grid--enableWrapping">
+<div class="grid grid--cols-2 grid--enableWrapping">
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
@@ -143,40 +143,38 @@ When you have horizontal navigation, there are a lot of common difficulties to o
 Since the grid system is powered by the flexbox css property (in modern browsers) the grid classes are able to take care of most of this for us.
 
 ```````HTML
-<!-- Example of how to use grid for navigation -->
-<nav class="grid grid--padding-5 grid--vAlign navExample">
-	<a href="#item0" class="grid__cell navExample__link">
-		<span class="grid__vAlignHelper">Very long item that is probably too long for navigation</span>
-	</a>
-	<a href="#item1" class="grid__cell navExample__link">
-		<span class="grid__vAlignHelper">short</span>
-	</a>
-	<a href="#item2" class="grid__cell navExample__link">
-		<span class="grid__vAlignHelper">Normal sized item</span>
-	</a>
-	<a href="#item4" class="grid__cell navExample__link">
-		<span class="grid__vAlignHelper">looooo ooooooooo ooooooooo oooong</span>
-	</a>
+<!-- Example of how to use the grid system for a navigation module -->
+<nav>
+	<ul class="grid grid--hasInners grid--vAlign navExample">
+		<li class="grid__cell navExample__item">
+			<a href="#item1" class="grid__inner navExample__link">Very long item that is probably too long for navigation</a>
+		</li>
+		<li class="grid__cell navExample__item">
+			<a href="#item2" class="grid__inner navExample__link">short</a>
+		</li>
+		<li class="grid__cell navExample__item">
+			<a href="#item3" class="grid__inner navExample__link">Normal sized item</a>
+		</li>
+		<li class="grid__cell navExample__item">
+			<a href="#item4" class="grid__inner navExample__link">looooo ooooooooo ooooooooo oooong</a>
+		</li>
+	</ul>
 </nav>
 ```````
 
 A few things to note:
 
-<strong>no grid--[width] class</strong><br>
-Yep that's right, you don't need to set a `grid--halves` or a `grid--sixths` class for the grid to work. If no width class is provided then it will automatically determine how wide the columns should be based on the content inside the grid cell (which is perfect for a horisontal nav bar). I'd recommend setting widths with module based media queries for smaller screen sizes though.
+<strong>no grid--cols-[count] class</strong><br>
+Yep that's right, you don't need to set a `grid--cols-#` class for the grid to work. If no width class is provided then it will automatically determine how wide the columns should be based on the content inside the grid cell (which is perfect for a horisontal nav bar). I'd recommend setting widths with module based media queries for smaller screen sizes though.
 
-<strong>grid--padding-#</strong><br>
-To quickly and easily add padding to all the grid cells at once, you can use the `grid--padding-#` modifier class. This class is a bit more powerful than most classes though so depending on the situation, it might be better to add the padding using module based styling instead.<br>
-Available Padding classes can be edited in the grid config file.
+<strong>grid--hasInners</strong><br>
+In order to ensure that the `<a>` elements inside the `<li>` elements take up the full height of the grid cell, the `grid--hasInners` class is used and the `<a>` elements are given the `grid__inner` class.
 
 <strong>grid--vAlign</strong><br>
-This is the part that vertically center aligns the text inside the link if the links around it have split to 2 lines already. You will notice that there is a "grid__vAlignHelper" span inside the `<a>` tags. These don't actually have any styling attatched to them but the `<a>` tags <em>need</em> an element inside them for the vertical alignment to work. I put the class on there to hint at why it's needed.
-
-<strong>It's not in a list!?!</strong><br>
-I hate how It's not inside a list but I couldn't find any way to make the links both center align the text and completely fill the available space in the column. When I put it inside a list, I basically had to decide between text that wasn't vertically center aligned, having links that didn't fill the entire space available, or resorting to javascript to force equal heights that way. Using javascript to force it felt excessive to me when a pure css approach is possible if you just leave the links out of a list. It's wrapped in a `<nav>` element, that should make it semantic enough I think.
+This is the part that vertically center aligns the text inside the link if the links around it have split to 2 lines already.
 
 <strong>navExample module classes</strong><br>
-"navExample" and "navExample__link" aren't part of the grid class set. to add custom styling to the nav, you need the "navExample" and "navExample__link" module classes to target the nav properly in the SASS files.
+"navExample", "navExample__item" and "navExample__link" aren't part of the grid class set. To add custom styling to the nav, you need these "navExample" module classes to target the nav properly in the SASS files.
 
 ##Adding gutters
 
@@ -186,7 +184,7 @@ A lot of the time you don't want your grid cells to be hard up against one anoth
 
 ```````HTML
 <!-- Adding a 20px gutter between the grid cells-->
-<div class="grid grid--quarters grid--gutter-20">
+<div class="grid grid--cols-4 grid--gutter-20">
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
 	<div class="grid__cell"><!-- grid content --></div>
@@ -208,7 +206,7 @@ I origionally did something clever with outline offset but IE11 doesn't support 
 ```````HTML
 ADDING A BORDER TO GRID CELLS THAT HAVE A GUTTER
 
-<div class="grid grid--quarters grid--hasInners grid--gutter-20 grid--border-2">
+<div class="grid grid--cols-4 grid--hasInners grid--gutter-20 grid--border-2">
 	<div class="grid__cell">
 		<div class="grid__inner"><!-- grid content --></div>
 	</div>
