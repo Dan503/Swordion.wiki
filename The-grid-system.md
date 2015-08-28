@@ -3,12 +3,12 @@ Swordion features a robust responsive grid system that is based on fractions. It
 ##In this section
 
 * [[Setting grid column widths|https://github.com/Dan503/Swordion/wiki/The-grid-system#setting-grid-column-widths]]
-  * Using the colspan feature
+  * [[Using the colspan feature|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-colspan-feature]]
 * [[Nesting grids|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-colspan-feature]]
 * [[Enable wrapping for multiple rows|https://github.com/Dan503/Swordion/wiki/The-grid-system#enable-wrapping-for-multiple-rows]]
 * [[Using the grid system for horizontal nav bars|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-grid-system-for-horizontal-nav-bars]]
 * [[Adding gutters|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-gutters]]
-  * Applying gutter spacing to the outer edges
+  * [[Applying gutter spacing to the outer edges|https://github.com/Dan503/Swordion/wiki/The-grid-system#using-the-colspan-feature]]
 * [[Adding borders to cells|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-with-a-gutter]]
   * [[Adding borders to cells WITHOUT gutters|https://github.com/Dan503/Swordion/wiki/The-grid-system#adding-borders-to-cells-without-gutters]]
 
@@ -176,6 +176,8 @@ This is the part that vertically center aligns the text inside the link if the l
 <strong>navExample module classes</strong><br>
 "navExample", "navExample__item" and "navExample__link" aren't part of the grid class set. To add custom styling to the nav, you need these "navExample" module classes to target the nav properly in the SASS files.
 
+**Warning: The content below this point is a little bit out of date**
+
 ##Adding gutters
 
 (Feature creates white borders instead of transparent gutters in IE8)
@@ -194,8 +196,6 @@ A lot of the time you don't want your grid cells to be hard up against one anoth
 
 The above example will add a 20px gutter between each column both horizontally and vertically.<br>
 Available gutter classes can be edited in the grid config file.
-
-###Applying gutter spacing to the outer edges
 
 ##Adding borders to cells with a gutter
 
