@@ -26,12 +26,12 @@ Here is a basic example of how to set a shared grid column width:
 </div>
 ```````
 
-In this example, it would generate 4 columns of equal width across the page. At certain break points, the columns automatically alter their width to a more appropriate size. For example, if the grid is given the class "grid--cols-4", currently at the "tablet" breakpoint (defined in the "break-points.scss" config file) the width of the columns change from 25% to 50%.
+In this example, it would generate 4 columns of equal width across the page. At certain break points, the columns automatically alter their width to a more appropriate size. For example, if the grid is given the class "grid--cols-4", currently at the "tablet" breakpoint the width of the columns change from 25% to 50%.
 
-Here is a full list of available grid column width classes and what their break points are (all of this can be altered in the "columns.scss" config file):
+Here is a full list of available grid column width classes and what their break points are (the breakpoints can be edited in the "grid-settings.scss" config file):
 
 - <strong>grid--cols-1</strong>
-  - Default column width: 100%;
+  - Column width: 100%;
   - Break points: none;
   - (Useful for when you still want access to the grid classes but you don't actually want any columns.)
 
@@ -41,12 +41,12 @@ Here is a full list of available grid column width classes and what their break 
      - breaks at 'mobile' (600px) to 100% width;
 
 - <strong>grid--cols-3</strong>
-  - Default column width: 33.33333%;
+  - Column width: 33.33333%;
   - Break points:
      - breaks at 'mobile' (600px) to 100% width;
 
 - <strong>grid--cols-4</strong>
-  - Default column width: 25%;
+  - Column width: 25%;
   - Break points:
      - breaks at 'tablet' (960px) to 50% width;
      - breaks at 'mobile' (600px) to 100% width;
