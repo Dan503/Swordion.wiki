@@ -4,7 +4,35 @@ The media Query mixin is a powerful tool that lets you create the most common so
 
 ##In this section
 
+``````````````````````````````
+Basic usage|#basic-usage
+* - Min/Max width|#min-max-width
+* - IE8 compatibility explained|#ie8-compatibility-explained
+* - Inside/Outside|#inside-outside
+ - Full list of media query ranges|#full-list-of-media-query-ranges
+
+* MQ variables|#mq-variables
+* - Naming your media queries|#naming-your-media-queries
+* - Enhanced maintainability|#enhanced-maintainability
+ - How to use an MQ variable|#how-to-use-an-mq-variable
+* - How to avoid issues when minifying the CSS|#how-to-avoid-issues-when-minifying-the-css
+
+* Combining media queries|#combining-media-queries
+* - Media query "or" statements|#media-query-or-statements
+* - Nesting media queries|#nesting-media-queries
+
+*Handling break points|#handling-break-points
+* - Base break points|#base-break-points
+* - Local break points|#local-break-points
+
+Global media queries|#global-media-queries
+```````````````````````````````
+
 * [[Basic usage|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#basic-usage]]
+	* [[Min/Max width|#min-max-width]]
+	* [[IE8 compatibility explained|#ie8-compatibility-explained]]
+	* [[Inside/Outside|#inside-outside]]
+	* [[Full list of media query ranges|#full-list-of-media-query-ranges]]
 * [[Using $MQ-xxxxx variables|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#using-mq-xxxxx-variables]]
 * [[Media Query "or" statements|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-or-statements]]
 * [[Media Query Break points|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-break-points]]
@@ -14,6 +42,8 @@ The media Query mixin is a powerful tool that lets you create the most common so
 ````````SCSS
 @include M-mq($range, $larger-breakpoint: null, $smaller-breakpoint: null){ @content }
 ````````
+
+###Min/Max width
 
 In this example we state that we want the background of the element to be red by default but change to blue if the screen is less than 600px wide
 
@@ -64,6 +94,8 @@ Note that in the sass, we state that the width is 600px but it gets outputted as
 
 But what about IE8? It can't read media queries so those `min` styles won't appear in IE properly... except they will ;)
 
+###IE8 compatibility explained
+
 This is the primary reason for why IE8 gets it's own style sheet Swordion. There is a `$fix-mqs` variable in the `/assets/sass/output-files/lt-ie9.scss` file. The media query mixin uses this variable to determine if IE should recieve the styles or not. This variable should be set to the max-width of the design on desktop.
 
 If you use a `min` range in the mixin and the value you give is less than the $fix-mqs variable, the styles will be dumped directly into the css without the media query wrapping.
@@ -99,7 +131,9 @@ outputted IE8 CSS:
 .element { background: red; background: blue; }
 `````````````
 
-But what about those times when you only want a style to be effective within a given range? Perhaps you only want something to be blue if it's a tablet sized screen but not appear on mobile. That is when the `inside` range type come in handy :)
+###Inside/Outside
+
+What about those times when you only want a style to be effective within a given range? Perhaps you only want something to be blue if it's a tablet sized screen but not appear on mobile. That is when the `inside` range type come in handy :)
 
 `````````````SCSS
 SASS:
@@ -152,7 +186,7 @@ outputted IE8 CSS:
 
 Yep that's right. If the $fix-mqs variable is higher than the max width of an `outside` range type, the styles will be dumped into the IE style sheet for IE compatibility. The same will also happen if using an `inside` range and the $fix-mqs variable is between the max and minimum width (I doubt that would happen very often though since $fix-mqs is meant to be the maximum width of the design)
 
-###Full list of media query ranges:
+###Full list of media query ranges
 
 ``````
 @include M-mq([range], XXX, YYY){ /*styles*/ }
