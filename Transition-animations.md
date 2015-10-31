@@ -1,4 +1,4 @@
-````````SASS
+````````SCSS
 @include M-animate($timing: 0.2s, $ease: ease-in-out, $attributes: all)
 ````````
 
@@ -12,7 +12,7 @@
 
 The absolute most basic and easiest way to add animation to your site is with this mixin:
 
-`````````````SASS
+`````````````SCSS
 @include M-animate;
 ```````````````````````
 
@@ -28,21 +28,21 @@ transition: all 0.2s ease-in-out;
 
 If you want to alter the timing so it has a different duration, it's as easy as:
 
-`````````````SASS
+`````````````SCSS
 //animation takes 0.5s to complete
 @include M-animate(0.5s);
 ```````````````````````
 
 Adding a delay can be done like this:
 
-`````````````SASS
+`````````````SCSS
 //animation takes 0.5s to complete and has a 0.2s delay
 @include M-animate(0.5s 0.2s);
 ```````````````````````
 
 To change the ease style you can do this
 
-`````````````SASS
+`````````````SCSS
 CHANGING THE EASE STYLE
 
 //using custom timing
@@ -56,7 +56,7 @@ CHANGING THE EASE STYLE
 
 If you only want to animate particular CSS attributes you can do this:
 
-`````````````SASS
+`````````````SCSS
 SPECIFYING ATTRIBUTES TO ANIMATE
 
 /*using custom settings*/
@@ -78,7 +78,7 @@ transition: background 0.2s ease-in-out, border 0.2s ease-in-out;
 
 That's pretty cool but what about if we want to give the background and border animation a duration of 1s with a 0.5s delay and a linear ease, but on the same element we also want to animate the opacity with default settings? It's easy with Swordion :)
 
-`````````````SASS
+`````````````SCSS
 ADVANCED TRANSITION SETTINGS
 
 $transition: (

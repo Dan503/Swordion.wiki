@@ -239,7 +239,7 @@ ADDING A BORDER TO GRID CELLS THAT DO NOT HAVE A GUTTER
 	<div class="grid__cell gridBorderExample__cell"><!-- grid content --></div>
 </div>
 ```````
-```````SASS
+```````SCSS
 SASS:
 .gridBorderExample {
 	&-cell, & {

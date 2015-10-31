@@ -1,4 +1,4 @@
-`````````````SASS
+`````````````SCSS
 @include M-kf-animate($name, $keyframes, $timing: 1s, $loops: infinite, $ease: linear, $fill: both);
 ```````````````````````
 
@@ -13,7 +13,7 @@
 
 The easiest way to use CSS keyframe animations is with the kf-animate mixin. Here is an example of how to do a simple animation of something fading in and out continuously (also the text is changing color).
 
-`````````````SASS
+`````````````SCSS
 //A simple SASS keyframe animation
 
 .element {
@@ -49,7 +49,7 @@ It can get really tedious having to figure out what all the keyframe percentages
 
 Well guess what! Swordion is able to take away all that pain and figure out the key frames for you! As long as you are happy with the keyframes all being evenly spaced, this is a perfectly fine way of writting your SASS animation code:
 
-`````````````SASS
+`````````````SCSS
 //Let Swordion calculate the keyframes for you!
 
 .element {
@@ -83,7 +83,7 @@ Well guess what! Swordion is able to take away all that pain and figure out the 
 
 If you want to maybe have a slow fade in while the background changes colors, you can do this:
 
-`````````````SASS
+`````````````SCSS
 //only animate the attributes you want to
 
 .element {
@@ -105,7 +105,7 @@ If you are wondering what that `1` at the end is, it's the number of loops the a
 
 This is the order that the kf-animate attributes go in and their default settings:
 
-`````````````SASS
+`````````````SCSS
 @include M-kf-animate($name, $keyframes, $timing: 1s, $loops: infinite, $ease: linear, $fill: both)
 ```````````````````````
 
@@ -117,7 +117,7 @@ If you are wondering what the `$fill` variable is, it's the `animation-fill-mode
 
 Ok, now for another scenario. What if we want to apply the same effect to a range of different elements, possibly even with different timings? If we used the kf-animate mixin to do this, yes it would work but we'd also have a whole heap of duplicated css in our output file. What we really want to be able to do is state the keyframes once but refer back to it multiple times with different timings. This is when the `kf-definition` and `kf-predefined` mixins come in handy.
 
-`````````````SASS
+`````````````SCSS
 //define a set of keyframes and then refer back to it multiple times with different timings
 
 .parent {
@@ -161,7 +161,7 @@ Ok, now for another scenario. What if we want to apply the same effect to a rang
 
 The variables for `kf-definition` are simply the animation name, followed by the animation set. The variables for `kf-predefined` are the same as `kf-animate` except without the `$keyframes` variable.
 
-`````````````SASS
+`````````````SCSS
 @include M-kf-definition($name, $keyframes);
 @include M-kf-predefined($name, $timing: 1s, $loops: infinite, $ease: linear, $fill: both);
 ```````````````````````

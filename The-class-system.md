@@ -49,7 +49,7 @@ Here is an example of how you would use the classes in your Sass code:
 ````````````
 
 ##SASS
-````````sass
+````````SCSS
 .navMenu {
 	&__list {
 		list-style: none;

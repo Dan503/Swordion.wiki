@@ -1,4 +1,4 @@
-````````SASS
+````````SCSS
 @include M-mq($range, $start-breakpoint: null, $end-breakpoint: null){ @content }
 ````````
 
@@ -13,7 +13,7 @@ This is probably the number 1 most useful mixin in Swordion.
 
 ##Basic usage
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 .element {
@@ -37,7 +37,7 @@ In that example we have stated that we want the background of the element to be 
 
 It's just as easy to state a minimum width:<br>
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 .element {
@@ -65,7 +65,7 @@ This is the primary reason for why IE8 gets it's own style sheet. There is a `$f
 
 If you use a `min` range in the mixin and the value you give is less than the $fix-mqs variable, the styles will be dumped directly into the css without the media query wrapping.
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 .element {
@@ -98,7 +98,7 @@ outputted IE8 CSS:
 
 But what about those times when you only want a style to be effective within a given range? Perhaps you only want something to be blue if it's a tablet sized screen? That is when the `inside` range type come in handy :)
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 .element {
@@ -122,7 +122,7 @@ Again notice how min-width gets outputted as +1 the value given to avoid potenti
 
 If you want something to be styled a certain way on mobiles and desktops but not tablets, we can use the `outside` range type:
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 .element {
@@ -153,7 +153,7 @@ Yep that's right. If the $fix-mqs variable is higher than the max width of an `o
 
 It's a bit of a pain in the ass for maintainability writing the media query conditions inline like that all the time, so the media query mixin can also accept the queries in variable form.
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 $MQ-example: inside, 1024px, 600px;
@@ -197,7 +197,7 @@ The CSS doesn't get minified on save. It only minifies when initializing the Gru
 
 Media Query "or" statements are only possible using a `$MQ-xxxxx` variable.
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 $MQ-example:
@@ -224,7 +224,7 @@ outputted CSS:
 
 This technique is the most useful when you are targeting a module which is inside a container which is changing in width quite frequently. It's a bit harder to make a counter media query for these though since as long as just a single rule in the or statement is true, the styles will take effect. To effectively create a counter media query for one of these multi queries, you need to carefully target all the gaps in the original statement.
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 $MQ-example:
@@ -262,7 +262,7 @@ outputted CSS:
 
 We're human, we hate using numbers instead of words so typing 600px all over the place is a pain in the ass and horrible for maintainability. That's why I've got a `break-points.scss` config file in the `/assets/sass/00-config/` folder. I've also got a handy `bp('breakPointName')` function for grabing them whenever you want.
 
-`````````````SASS
+`````````````SCSS
 SASS:
 
 $MQ-example: inside, bp('tablet'), bp('mobile');
