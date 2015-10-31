@@ -81,7 +81,7 @@ But what about IE8? It can't read media queries so those `min` styles won't appe
 
 ###IE8 compatibility explained
 
-This is the primary reason for why IE8 gets it's own style sheet Swordion. There is a `$fix-mqs` variable in the `/assets/sass/output-files/lt-ie9.scss` file. The media query mixin uses this variable to determine if IE should recieve the styles or not. This variable should be set to the max-width of the design on desktop.
+This is the primary reason for why IE8 gets it's own style sheet in Swordion. There is a `$fix-mqs` variable in the `/assets/sass/output-files/lt-ie9.scss` file. The media query mixin uses this variable to determine if IE should recieve the styles or not. This variable should be set to the max-width of the design on desktop.
 
 If you use a `min` range in the mixin and the value you give is less than the $fix-mqs variable, the styles will be dumped directly into the css without the media query wrapping.
 
@@ -241,15 +241,15 @@ $MQ-[element]--[is/not]-[objective]: ([range], [larger-width], [smaller-width]);
 
 Here is the breakdown of what each part means
 
-**$MQ** MQ at the start tells us it's a media query variable (helps when scanning through code)
+**$MQ** - MQ at the start tells us it's a media query variable (helps when scanning through the code)
 
-**[element]** The current element name. So for `.car__door` [element] would be `door`
+**[element]** - The current element name. So for `.car__door` [element] would be `door`
 
-**[is/not]** A binary true or false declaration. It can be something like "has" or "no" if that makes more sense grammatically. It just has to have an obvious true/false meaning to it. (Most of the time it will be "is")
+**[is/not]** - A binary true or false declaration. It can be something like "has" or "no" if that makes more sense grammatically. It just has to have an obvious true/false meaning to it. (Most of the time it will be "is")
 
-**[objective]** a name for the objective you are trying to achieve. Try to keep it short as possible but still clear.
+**[objective]** - a name for the objective you are trying to achieve. Try to keep it short as possible but still clear.
 
-**([range], [larger-width], [smaller-width])** the exact same as what you would put between the brackets of the media query mixin if you were doing it inline.
+**([range], [larger-width], [smaller-width])** - the exact same as what you would put between the brackets of the media query mixin if you were doing it inline.
 
 Here is an example of how to use it (the "not" examples are a little unecessary but I've added them for demonstration):
 
@@ -315,12 +315,12 @@ If you do this in your SASS file:
 `````````````SCSS
 SASS that will cause the issue:
 
-$MQ-element--is-altColor: (max, 600px);
+$MQ-module--is-altColor: (max, 600px);
 
 .module {
 	background: red;
 
-	@include M-mq($MQ-element--is-altColor){
+	@include M-mq($MQ-module--is-altColor){
 		background: blue;
 	}
 
@@ -356,7 +356,7 @@ So to avoid this, you place the media query _after_ the default and modifier sty
 `````````````SCSS
 SASS that doesn't cause the issue:
 
-$MQ-element--is-altColor: (max, 600px);
+$MQ-module--is-altColor: (max, 600px);
 
 .module {
 	background: red;
@@ -365,7 +365,7 @@ $MQ-element--is-altColor: (max, 600px);
 		background: green;
 	}
 
-	@include M-mq($MQ-element--is-altColor){
+	@include M-mq($MQ-module--is-altColor){
 		background: blue;
 	}
 }
@@ -443,9 +443,9 @@ $MQ-element--is-blue:
 ;
 
 $MQ-element--not-blue:
-	(min, 1024px),//$MQ-example doesn't go any higher than 1024px
-	(inside, 980px, 600px)//$MQ-example doesn't target screen sizes between 980px and 600px.
-	//$MQ-example covers all screen sizes below 600px so no further queries are needed for the counter query
+	(min, 1024px),/*$MQ-example doesn't go any higher than 1024px*/
+	(inside, 980px, 600px)/*$MQ-example doesn't target screen sizes between 980px and 600px.*/
+	/*$MQ-element--is-blue covers all screen sizes below 600px so no further queries are needed for the counter query*/
 ;
 
 .element {
@@ -519,10 +519,12 @@ outputted CSS:
 ###Base break points
 
 ```````````
+Base break point config file location:
+
 /assets/sass/01-config-SASS/03-breakPoints-MQs-SASS/00-breakPoints--base.scss
 ````````````
 
-We're human, we hate using numbers instead of words so typing 600px all over the place is a pain in the ass and horrible for maintainability. That's why I've got a config file that lets us define the main breakpoints for the site. I've also got a handy `bp('breakPointName')` function for grabing them whenever you want.
+We're human, we hate using numbers instead of words so typing 600px all over the place is a pain in the ass and horrible for maintainability. That's why I've got a config file that lets us define the main break points for the site. I've also got a handy `bp('breakPointName')` function for grabing them whenever you want.
 
 `````````````SCSS
 SASS:
@@ -551,13 +553,13 @@ Here is a list of the default break points:
 
 ``````````SCSS
 $breakPoints: (
-	'tiny': 350px, //*essentially iphones in portrait view only*/
+	'tiny': 350px, /*essentially iphones in portrait view only*/
 	'small': 480px,
-	'mobile': 600px, ///*!MAJOR BREAK POINT!*//*Maximum for strict mobile view*/
-	'mid': 770px, //*essentially the maximum for iPads in portrait*/
-	'tablet': 960px, ///*!MAJOR BREAK POINT!*/ /*tends to be a good place to switch to tablet view*/
-	'large': 1024px, //*maximum for iPads in landscape*/
-	'page': 1200px, ///*!MAJOR BREAK POINT!*//*Point at which the edge of the desktop design meets the edge of the screen*/
+	'mobile': 600px, /*!MAJOR BREAK POINT!*//*Maximum for strict mobile view*/
+	'mid': 770px, /*essentially the maximum for iPads in portrait*/
+	'tablet': 960px, /*!MAJOR BREAK POINT!*/ /*tends to be a good place to switch to tablet view*/
+	'large': 1024px, /*maximum for iPads in landscape*/
+	'page': 1200px, /*!MAJOR BREAK POINT!*//*Point at which the edge of the desktop design meets the edge of the screen*/
 );
 ``````````
 
