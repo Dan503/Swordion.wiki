@@ -5,15 +5,30 @@ The media Query mixin is a powerful tool that lets you create the most common so
 ##In this section
 
 * [[Basic usage|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#basic-usage]]
-* [[Using $MQ-xxxxx variables|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#using-mq-xxxxx-variables]]
-* [[Media Query "or" statements|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-or-statements]]
-* [[Media Query Break points|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-break-points]]
+	* [[Min/Max width||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#min-max-width]]
+	* [[IE8 compatibility explained||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#ie8-compatibility-explained]]
+	* [[Inside/Outside||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#inside-outside]]
+	* [[Full list of media query ranges||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#full-list-of-media-query-ranges]]
+* [[MQ variables||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#mq-variables]]
+	* [[Naming your media queries||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#naming-your-media-queries]]
+	* [[Enhanced maintainability||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#enhanced-maintainability]]
+	* [[How to use an MQ variable||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#how-to-use-an-mq-variable]]
+	* [[How to avoid issues when minifying the CSS||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#how-to-avoid-issues-when-minifying-the-css]]
+* [[Combining media queries||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#combining-media-queries]]
+	* [[Media query "or" statements|https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#media-query-or-statements]]
+	* [[Nesting media queries||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#nesting-media-queries]]
+* [[Handling break points||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#handling-break-points]]
+	* [[Base break points||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#base-break-points]]
+	* [[Local break points||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#local-break-points]]
+* [[Global media queries||https://github.com/Dan503/Swordion/wiki/The-media-query-mixin#global-media-queries]]
 
 ##Basic usage
 
 ````````SCSS
 @include M-mq($range, $larger-breakpoint: null, $smaller-breakpoint: null){ @content }
 ````````
+
+###Min/Max width
 
 In this example we state that we want the background of the element to be red by default but change to blue if the screen is less than 600px wide
 
@@ -64,6 +79,8 @@ Note that in the sass, we state that the width is 600px but it gets outputted as
 
 But what about IE8? It can't read media queries so those `min` styles won't appear in IE properly... except they will ;)
 
+###IE8 compatibility explained
+
 This is the primary reason for why IE8 gets it's own style sheet Swordion. There is a `$fix-mqs` variable in the `/assets/sass/output-files/lt-ie9.scss` file. The media query mixin uses this variable to determine if IE should recieve the styles or not. This variable should be set to the max-width of the design on desktop.
 
 If you use a `min` range in the mixin and the value you give is less than the $fix-mqs variable, the styles will be dumped directly into the css without the media query wrapping.
@@ -99,7 +116,9 @@ outputted IE8 CSS:
 .element { background: red; background: blue; }
 `````````````
 
-But what about those times when you only want a style to be effective within a given range? Perhaps you only want something to be blue if it's a tablet sized screen but not appear on mobile. That is when the `inside` range type come in handy :)
+###Inside/Outside
+
+What about those times when you only want a style to be effective within a given range? Perhaps you only want something to be blue if it's a tablet sized screen but not appear on mobile. That is when the `inside` range type come in handy :)
 
 `````````````SCSS
 SASS:
@@ -152,7 +171,7 @@ outputted IE8 CSS:
 
 Yep that's right. If the $fix-mqs variable is higher than the max width of an `outside` range type, the styles will be dumped into the IE style sheet for IE compatibility. The same will also happen if using an `inside` range and the $fix-mqs variable is between the max and minimum width (I doubt that would happen very often though since $fix-mqs is meant to be the maximum width of the design)
 
-###Full list of media query ranges:
+###Full list of media query ranges
 
 ``````
 @include M-mq([range], XXX, YYY){ /*styles*/ }
@@ -196,11 +215,11 @@ Double value ranges
 	outside-device-ratio : 'not screen and (max-device-aspect-ratio: XXX) and (min-device-aspect-ratio: YYY)',
 ``````````````
 
-##Using MQ variables
+##MQ variables
 
 There are two very strong reasons for using an MQ variable over writing the media query inline like I've been doing so far.
 
-###MQ variables allow you to name your media queries.
+###Naming your media queries
 
 Have you ever opened up a style sheet, seen a wall of media queries and not have a clue what any of them are for? Ok you probably understood that a certain block of styles was to make the site look good on mobile, but I'm not talking about that. I mean just from looking at the code, were you able to understand _why_ the developer wrote those styles?
 
@@ -208,7 +227,7 @@ Styles in Media queries are always written with a certain objective in mind. Obj
 
 What if you decide later on that you actually want the sidebar to go full width at a larger screen size? You don't want the text shrinking at that larger screen size though, that's good as it is. Well generally you would need to create a new media query and then scour the styles looking for the side bar related stuff, then cherry pick that stuff out. Often that leads to styles being missed and then you being left all dazed and confused about why your site is looking broken. Wouldn't it be easier if the styles were already broken down into the individual objectives that the styling was trying to achieve?
 
-###MQ variables are FAR better for maintainability.
+###Enhanced maintainability
 
 You state the media query once at the top of your SASS file and then you can re-use it as many times as you like. If you need to change it later on, you change it once and it updates across the entire style sheet. In combination with the ability to name the variables based on the objective that they are trying to achieve, MQ variables make working with media queries far easier to maintain.
 
@@ -382,9 +401,9 @@ Even keeping that rule in mind though, things can sometimes go a little weird wh
 
 <strong>Note:</strong> The CSS doesn't get minified on save. It only minifies when initializing the Grunt task runner. This is to speed up compile time when saving.
 
-##Combining Media Queries
+##Combining media queries
 
-###Media Query "or" statements
+###Media query "or" statements
 
 Media Query "or" statements are only possible using an MQ variable.
 
@@ -449,7 +468,7 @@ outputted CSS:
 }
 `````````````
 
-###Nesting Media Queries
+###Nesting media queries
 
 So the scenario is that you have some styles you want to apply only when both the side bar is full width and the sub heading is hidden. This is the easiest way to do that:
 
@@ -495,9 +514,9 @@ outputted CSS:
 
 
 
-##Handling Break points
+##Handling break points
 
-###Base breakpoints
+###Base break points
 
 ```````````
 /assets/sass/01-config-SASS/03-breakPoints-MQs-SASS/00-breakPoints--base.scss
@@ -542,7 +561,7 @@ $breakPoints: (
 );
 ``````````
 
-###Local Break points
+###Local break points
 
 If you use the same breakpoint more than once, you should save the breakpoint to a breakpoint variable for easier maintainability.
 
@@ -575,7 +594,7 @@ $MQ-element--not-blue:
 
 Note that the BP variables are essentially the same as the MQ variables except that they are missing the binary `[is/not]` part of the variable. A breakpoint on it's own doesn't define weather styles are active or not, so it doesn't make sense to give a breakpoint variable a binary operator.
 
-##Global Media Queries
+##Global media queries
 
 Quite often, we need to make media queries that can be used across multiple modules. In those situations, it's best to create a global MQ variable. These are stored here:
 
