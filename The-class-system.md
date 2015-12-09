@@ -79,6 +79,8 @@ Here is an example of how you would use the classes in your Sass code:
 
 ##Generated CSS
 ````````````css
+.navMenu__toggle { display: block; padding: 10px 20px; background: #000; color: #fff; }
+
 .navMenu__list { list-style: none; text-align: center; padding: 0; }
 
 .navMenu__item { display: inline-block; }
@@ -87,5 +89,4 @@ Here is an example of how you would use the classes in your Sass code:
 
 .navMenu__link--isActive { background: #000; color: #fff; }
 
-.navMenu__toggle { display: block; padding: 10px 20px; background: #000; color: #fff; }
 ```````````
