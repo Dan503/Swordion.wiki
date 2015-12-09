@@ -51,29 +51,29 @@ Here is an example of how you would use the classes in your Sass code:
 ##SASS
 ````````SCSS
 .navMenu {
-	&__list {
-		list-style: none;
-		text-align: center;
-		padding: 0;
-	}
-	&__item {
-		display: inline-block;
-	}
-	&__link {
-		display: block;
-		padding 10px;
-
-		&--isActive {
-			background: #000;
-			color: #fff;
-		}
-	}
 	&__toggle {
 		display: block;
 		padding: 10px 20px;
 		background: #000;
 		color: #fff;
 	}
+	&__list {
+		list-style: none;
+		text-align: center;
+		padding: 0;
+	}
+		&__item {
+			display: inline-block;
+		}
+			&__link {
+				display: block;
+				padding 10px;
+
+				&--isActive {
+					background: #000;
+					color: #fff;
+				}
+			}
 }
 ```````
 
