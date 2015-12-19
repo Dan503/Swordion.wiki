@@ -183,11 +183,9 @@ Single value ranges
 	min : 'screen and (min-width: XXX)',
 	max : 'screen and (max-width: XXX)',
 
-//height coming soon
 	min-height : 'screen and (min-height: XXX)',
 	max-height : 'screen and (max-height: XXX)',
 
-//ratio's coming soon
 	ratio : 'screen and (aspect-ratio: XXX)',
 	min-ratio : 'screen and (min-aspect-ratio: XXX)',
 	max-ratio : 'screen and (max-aspect-ratio: XXX)',
@@ -203,11 +201,9 @@ Double value ranges
 	inside : 'screen and (max-width: XXX) and (min-width: YYY)',
 	outside : 'not screen and (max-width: XXX) and (min-width: YYY)',
 
-//height coming soon
 	inside-height : 'screen and (max-height: XXX) and (min-height: YYY)',
 	outside-height : 'not screen and (max-height: XXX) and (min-height: YYY)',
 
-//ratio's coming soon
 	inside-ratio : 'screen and (max-aspect-ratio: XXX) and (min-aspect-ratio: YYY)',
 	outside-ratio : 'not screen and (max-aspect-ratio: XXX) and (min-aspect-ratio: YYY)',
 
@@ -511,7 +507,11 @@ outputted CSS:
 	.module__mainHeading { background: red; }
 }
 `````````````
+I'm looking into a more streamlined way of incorporating combined media queries without having to nest them but currently this is the best available method.
 
+**Warning: **
+
+_outside_, _outside-height_, _outside-ratio_, and _outside-device-ratio_ currently do not support this media query nesting technique.
 
 
 ##Handling break points
