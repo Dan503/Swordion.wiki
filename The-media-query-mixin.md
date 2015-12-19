@@ -509,7 +509,7 @@ outputted CSS:
 `````````````
 I'm looking into a more streamlined way of incorporating combined media queries without having to nest them but currently this is the best available method.
 
-**Warning: **
+**Warning:**
 
 _outside_, _outside-height_, _outside-ratio_, and _outside-device-ratio_ currently do not support this media query nesting technique.
 
